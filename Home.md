@@ -14,4 +14,6 @@ This application has login and registration activities in Firebase service
 
 ![](https://github.com/Prathyushanomula/Lab3/blob/master/Documentation/l3-2.PNG)
 
+![](https://github.com/Prathyushanomula/Lab3/blob/master/Documentation/l3-3.PNG)
+
 
