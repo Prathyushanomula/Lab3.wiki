@@ -2,7 +2,7 @@
 
 Login and Registration Activities:
 
-This application has login and registration activities in Firebase service
+This application has sign in and registration activities in Firebase service
 
 ![](https://github.com/Prathyushanomula/Lab3/blob/master/Documentation/log.jpeg)
 
