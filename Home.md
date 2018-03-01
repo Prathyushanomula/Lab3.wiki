@@ -16,6 +16,8 @@ The following is for image analysis:
 
 ![](https://github.com/Prathyushanomula/Lab3/blob/master/Documentation/l3-2.PNG)
 
+This is by using the smartphone hardware features:
+
 ![](https://github.com/Prathyushanomula/Lab3/blob/master/Documentation/l3-3.PNG)
 
 The following is the code for MainActivity.java file:
