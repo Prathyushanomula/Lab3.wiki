@@ -1,4 +1,4 @@
-Welcome to the Lab3 wiki!
+### Lab Assignment 3
 
 Login and Registration Activities:
 
@@ -15,6 +15,8 @@ This application has login and registration activities in Firebase service
 ![](https://github.com/Prathyushanomula/Lab3/blob/master/Documentation/l3-2.PNG)
 
 ![](https://github.com/Prathyushanomula/Lab3/blob/master/Documentation/l3-3.PNG)
+
+The following is the code for MainActivity.java file:
 
 ![](https://github.com/Prathyushanomula/Lab3/blob/master/Documentation/l34.PNG)
 
